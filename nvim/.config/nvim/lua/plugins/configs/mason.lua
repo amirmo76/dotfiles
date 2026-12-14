@@ -6,6 +6,7 @@ return {
     'stylua',
     'typescript-language-server',
     'html-lsp',
-    'wgsl_analyzer',
+    'htmx-lsp',
+    'wgsl-analyzer',
   },
 }

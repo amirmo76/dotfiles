@@ -10,12 +10,6 @@ return {
     'WhoIsSethDaniel/mason-tool-installer.nvim',
     opts = require 'plugins.configs.mason',
     dependencies = { 'williamboman/mason.nvim' },
-    cmd = {
-      'MasonToolsInstall',
-      'MasonToolsInstallSync',
-      'MasonToolsUpdate',
-      'MasonToolsUpdateSync',
-      'MasonToolsClean',
-    },
+    event = 'VeryLazy',
   },
 }

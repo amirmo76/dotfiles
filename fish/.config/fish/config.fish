@@ -54,3 +54,14 @@ if test -d $HOME/.local/share/pnpm
         set -gx PATH "$PNPM_HOME" $PATH
     end
 end
+
+function claude-main --description 'Run Claude Code with the main account profile'
+    env CLAUDE_CONFIG_DIR=$HOME/.claude claude $argv
+end
+funcsave claude-main
+
+
+function claude-alt --description 'Run Claude Code with the alternative account profile'
+    env CLAUDE_CONFIG_DIR=$HOME/.claude-alt claude $argv
+end
+funcsave claude-alt
